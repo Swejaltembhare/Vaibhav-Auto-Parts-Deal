@@ -471,6 +471,21 @@ export default function App() {
 
       {/* ===== ABOUT ===== */}
       <section id="about" className="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 22 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.5 }}
+          transition={{ duration: 0.55, ease: "easeOut" }}
+          className="text-center max-w-2xl mx-auto mb-12"
+        >
+          <span className="text-orange-600 dark:text-orange-500 font-semibold text-xs sm:text-sm uppercase tracking-widest">
+            {t("About Us")}
+          </span>
+          <h2 className="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
+            {t("Amgaon's Trusted Two-Wheeler Shop — Since 2002")}
+          </h2>
+        </motion.div>
+
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -501,13 +516,7 @@ export default function App() {
             transition={{ duration: 0.6 }}
             className="order-1 lg:order-2"
           >
-            <span className="text-orange-600 dark:text-orange-500 font-semibold text-xs sm:text-sm uppercase tracking-widest">
-              {t("About Us")}
-            </span>
-            <h2 className="mt-2 text-3xl sm:text-4xl font-bold text-slate-900 dark:text-white tracking-tight">
-              {t("Amgaon's Trusted Two-Wheeler Shop — Since 2002")}
-            </h2>
-            <p className="mt-4 text-slate-700 dark:text-slate-400 leading-relaxed">
+            <p className="text-slate-700 dark:text-slate-400 leading-relaxed">
               <strong className="text-slate-900 dark:text-white">
                 Vaibhav Auto Parts & Deal
               </strong>{" "}
