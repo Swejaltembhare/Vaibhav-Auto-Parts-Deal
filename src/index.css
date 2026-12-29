@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Manrope', sans-serif;
+    font-feature-settings: "ss01" on;
+  }
+
+  html[lang="hi"] body {
+    font-family: 'Noto Sans Devanagari', 'Manrope', sans-serif;
+  }
+}
+
+/* Custom subtle scrollbar — theme aware */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9; /* light theme track */
+}
+::-webkit-scrollbar-thumb {
+  background: #94a3b8; /* light theme thumb */
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #f97316; /* orange on hover */
+}
+
+/* Dark theme scrollbar */
+.dark ::-webkit-scrollbar-track {
+  background: #0f172a;
+}
+.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+}
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: #f97316;
+}
+
+/* Firefox scrollbar support */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #94a3b8 #f1f5f9;
+}
+.dark * {
+  scrollbar-color: #334155 #0f172a;
+}
+
+/* Consistent sizing across breakpoints */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+button, input, textarea, select {
+  font: inherit;
+}
+
+:focus-visible {
+  outline-offset: 3px;
+}
