@@ -79,7 +79,7 @@ const GALLERY = [
 const STATS = [
   { icon: Award, value: 20, suffix: "+", label: "Years Experience" },
   { icon: Users, value: 5000, suffix: "+", label: "Happy Customers" },
-  { icon: Bike, value: 100, suffix: "+", label: "Bikes in Stock" },
+  { icon: Bike, value: 600, suffix: "+", label: "Bikes in Stock" },
   { icon: Star, value: 4.8, suffix: "★", decimals: 1, label: "Google Rating" },
 ];
 
