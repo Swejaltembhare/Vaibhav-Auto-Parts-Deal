@@ -78,7 +78,7 @@ const GALLERY = [
 
 const STATS = [
   { icon: Award, value: 20, suffix: "+", label: "Years Experience" },
-  { icon: Users, value: 5000, suffix: "+", label: "Happy Customers" },
+  { icon: Users, value: 50000, suffix: "+", label: "Happy Customers" },
   { icon: Bike, value: 600, suffix: "+", label: "Bikes in Stock" },
   { icon: Star, value: 4.8, suffix: "★", decimals: 1, label: "Google Rating" },
 ];
@@ -361,7 +361,7 @@ export default function App() {
               transition={{ duration: 0.7, delay: 0.2 }}
               className="hero-description mt-6 text-base sm:text-lg text-slate-200 max-w-xl mx-auto lg:mx-0 font-light leading-relaxed"
             >
-              {t("Genuine spare parts, two-wheeler accessories, expert repairing, and best-value second-hand bike buying, selling & exchange — Court ke samne, Amgaon–Gondia Road.")}
+              {t("Genuine spare parts, two-wheeler accessories, expert repairing, and best-value second-hand bike buying, selling & exchange — In front of Amgaon Court, Amgaon–Gondia Road.")}
             </motion.p>
 
             <motion.div
@@ -520,7 +520,7 @@ export default function App() {
               <strong className="text-slate-900 dark:text-white">
                 Vaibhav Auto Parts & Deal
               </strong>{" "}
-              {t("was established in 2002 on Amgaon–Gondia Road, opposite the Court. For over")}{" "}
+              {t("was established in 2002 on Amgaon–Gondia Road, in front of Amgaon Court. For over")}{" "}
               <strong className="text-orange-600 dark:text-orange-500">{t("20 years")}</strong>
               {t(", we have served riders in Amgaon and nearby areas with genuine bike spare parts, accessories, and dependable service.")}
             </p>
@@ -651,7 +651,7 @@ export default function App() {
               {t("Shop Photos")}
             </h2>
             <p className="mt-3 text-slate-600 dark:text-slate-400 text-sm sm:text-base">
-              {t("Located opposite the Court on Amgaon–Gondia Road. Explore our store and two-wheeler collection.")}
+              {t("Located in front of Amgaon Court on Amgaon–Gondia Road. Explore our store and two-wheeler collection.")}
             </p>
           </motion.div>
 
@@ -908,7 +908,7 @@ export default function App() {
                 <div>
                   <h4 className="font-semibold text-slate-900 dark:text-white text-sm">{t("Address")}</h4>
                   <p className="text-sm text-slate-600 dark:text-slate-400 mt-0.5">
-                    {t("Amgaon–Gondia Road, opposite the Court, Amgaon, Maharashtra (99CG+9J3)")}
+                    {t("Amgaon–Gondia Road, in front of Amgaon Court, Amgaon, Maharashtra (99CG+9J3)")}
                   </p>
                 </div>
               </div>
@@ -1229,7 +1229,7 @@ export default function App() {
             <ul className="space-y-2 text-sm text-slate-600 dark:text-slate-400">
               <li className="flex items-start gap-2">
                 <MapPin className="w-4 h-4 text-orange-600 dark:text-orange-500 mt-0.5 shrink-0" />
-                {t("Amgaon–Gondia Road, opposite the Court, Amgaon")}
+                {t("Amgaon–Gondia Road, in front of Amgaon Court, Amgaon")}
               </li>
               <li className="flex items-start gap-2">
                 <Phone className="w-4 h-4 text-orange-600 dark:text-orange-500 mt-0.5 shrink-0" />
